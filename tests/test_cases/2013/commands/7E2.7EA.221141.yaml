@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     CAMARO_IGN_V_V2: 14.9
   response: 7EA0462114195
+- expected_values:
+    CAMARO_IGN_V_V2: 15
+  response: 7EA0462114196
+- expected_values:
+    CAMARO_IGN_V_V2: 15.1
+  response: 7EA0462114197
+- expected_values:
+    CAMARO_IGN_V_V2: 15.2
+  response: 7EA0462114198
