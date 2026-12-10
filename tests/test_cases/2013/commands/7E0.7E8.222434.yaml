@@ -1,32 +1,14 @@
 command_id: 7E0.7E8.222434
 test_cases:
 - expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: -66
-  response: 7E80562243457C4
+    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: -87
+  response: 7E80562243457AF
 - expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 106
-  response: '7E8056224345870'
+    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 281
+  response: 7E805622434591F
 - expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 216
-  response: 7E80562243458DE
+    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 488
+  response: 7E80562243459EE
 - expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 312
-  response: 7E805622434593E
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 353
-  response: '7E8056224345967'
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 380
-  response: '7E8056224345982'
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 411
-  response: 7E80562243459A1
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 632
-  response: 7E8056224345A7E
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 662
-  response: 7E8056224345A9C
-- expected_values:
-    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 1359
-  response: 7E8056224345D55
+    CAMARO_ECM_AXLE_TQ_DRIVER_REQ: 2341
+  response: 7E805622434612B

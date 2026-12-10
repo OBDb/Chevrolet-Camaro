@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     CAMARO_GEAR_RAT_V2: 74
   response: 7EA046219A14A
+- expected_values:
+    CAMARO_GEAR_RAT_V2: 152
+  response: 7EA046219A198
+- expected_values:
+    CAMARO_GEAR_RAT_V2: 255
+  response: 7EA046219A1FF
