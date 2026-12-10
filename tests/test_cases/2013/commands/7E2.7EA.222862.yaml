@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    CAMARO_TRANS_P: 7658
+  response: 7EA056228621DEA
+- expected_values:
+    CAMARO_TRANS_P: 7679
+  response: 7EA056228621DFF
+- expected_values:
+    CAMARO_TRANS_P: 7732
+  response: 7EA056228621E34
+- expected_values:
+    CAMARO_TRANS_P: 7802
+  response: 7EA056228621E7A
+- expected_values:
+    CAMARO_TRANS_P: 7920
+  response: 7EA056228621EF0
+- expected_values:
+    CAMARO_TRANS_P: 8064
+  response: 7EA056228621F80
+- expected_values:
+    CAMARO_TRANS_P: 8748
+  response: 7EA05622862222C
+- expected_values:
+    CAMARO_TRANS_P: 8780
+  response: 7EA05622862224C
+- expected_values:
+    CAMARO_TRANS_P: 9493
+  response: 7EA056228622515
