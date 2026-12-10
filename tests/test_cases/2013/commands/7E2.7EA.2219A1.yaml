@@ -1,0 +1,11 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    CAMARO_GEAR_RAT_V2: 54
+  response: 7EA046219A136
+- expected_values:
+    CAMARO_GEAR_RAT_V2: 73
+  response: 7EA046219A149
+- expected_values:
+    CAMARO_GEAR_RAT_V2: 74
+  response: 7EA046219A14A

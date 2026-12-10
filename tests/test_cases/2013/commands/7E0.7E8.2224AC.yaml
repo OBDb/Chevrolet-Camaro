@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2224AC
+test_cases:
+- expected_values:
+    CAMARO_BAT_THERMAL: 0
+  response: 7E8056224AC0000

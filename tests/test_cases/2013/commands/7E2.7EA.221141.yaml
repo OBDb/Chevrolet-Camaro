@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    CAMARO_IGN_V_V2: 14.8
+  response: 7EA0462114194
+- expected_values:
+    CAMARO_IGN_V_V2: 14.9
+  response: 7EA0462114195
