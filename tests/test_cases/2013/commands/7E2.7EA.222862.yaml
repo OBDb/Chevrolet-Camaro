@@ -1,14 +1,14 @@
 command_id: 7E2.7EA.222862
 test_cases:
 - expected_values:
-    CAMARO_TRANS_P: 6885
-  response: 7EA056228621AE5
+    CAMARO_TRANS_P: 6797
+  response: 7EA056228621A8D
 - expected_values:
     CAMARO_TRANS_P: 7679
   response: 7EA056228621DFF
 - expected_values:
-    CAMARO_TRANS_P: 9493
-  response: 7EA056228622515
+    CAMARO_TRANS_P: 8197
+  response: 7EA056228622005
 - expected_values:
-    CAMARO_TRANS_P: 14841
-  response: 7EA0562286239F9
+    CAMARO_TRANS_P: 14876
+  response: 7EA056228623A1C
